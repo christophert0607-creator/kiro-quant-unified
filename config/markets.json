@@ -1,0 +1,32 @@
+{
+  "markets": {
+    "hk": {
+      "name": "Hong Kong",
+      "timezone": "Asia/Hong_Kong",
+      "session": {
+        "pre_market": {"start": "09:00", "end": "09:30"},
+        "main": {"start": "09:30", "end": "12:00"},
+        "lunch": {"start": "12:00", "end": "13:00"},
+        "afternoon": {"start": "13:00", "end": "16:00"},
+        "after_hours": {"start": "16:01", "end": "23:59"}
+      },
+      "symbols": ["0700.HK", "9988.HK", "3690.HK", "1024.HK", "2318.HK", "1299.HK", "0941.HK", "0688.HK", "1109.HK", "1810.HK"]
+    },
+    "us": {
+      "name": "United States",
+      "timezone": "America/New_York",
+      "session": {
+        "pre_market": {"start": "04:00", "end": "09:30"},
+        "main": {"start": "09:30", "end": "16:00"},
+        "after_hours": {"start": "16:01", "end": "20:00"}
+      },
+      "symbols": ["NVDA", "TSLA", "AAPL", "MSFT", "GOOGL", "AMZN", "META", "PLTR", "AMD", "NFLX"]
+    }
+  },
+  "routing": {
+    "hk_hours_hkt": {"open": "09:30", "close": "16:00"},
+    "us_hours_hkt": {"open": "21:30", "close": "04:00"},
+    "auto_switch": true,
+    "prefer_hk_over_weekend": true
+  }
+}
